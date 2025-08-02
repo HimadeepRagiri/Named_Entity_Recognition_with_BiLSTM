@@ -24,6 +24,7 @@ Named_Entity_Recognition_with_BiLSTM/
 ├── main.py                  # Main training script
 ├── app.py                   # Flask web application
 ├── requirements.txt         # Project dependencies
+├── LICENSE                  # MIT License
 └── README.md               # Project documentation
 ```
 
@@ -42,11 +43,8 @@ Named_Entity_Recognition_with_BiLSTM/
 
 1. Clone the repository:
 ```bash
-git clone --no-checkout https://github.com/HimadeepRagiri/ML-and-DL-Projects.git
-cd ML-and-DL-Projects
-git sparse-checkout init --cone
-git sparse-checkout set NLP_Projects/Named_Entity_Recognition_with_BiLSTM
-cd NLP_Projects/Named_Entity_Recognition_with_BiLSTM
+git clone https://github.com/HimadeepRagiri/Named_Entity_Recognition_with_BiLSTM.git
+cd Named_Entity_Recognition_with_BiLSTM
 ```
 
 2. Create and activate a virtual environment (optional but recommended):
@@ -184,6 +182,10 @@ Output:
 
 ## Contributing
 Contributions are welcome! Please feel free to submit a Pull Request.
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ## Acknowledgments
 - CoNLL-2003 dataset creators
